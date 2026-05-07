@@ -1,0 +1,64 @@
+@use './../../utilities/variables' as *;
+
+.site-footer {
+	color: $white;
+	background: $primary;
+	padding: 2rem 0;
+
+	@media (min-width: $bp-medium) {
+		padding: 4rem 0;
+	}
+	
+	h2 {
+		font-size: 1.5rem;
+
+		@media (min-width: $bp-small) {
+			font-size: 1.7rem;
+		}
+	}
+
+	p {
+		margin: 12px 0;
+	}
+
+
+	.footer-columns {
+		display: grid;
+		gap: 1rem;
+
+		@media (min-width: $bp-small) {
+			grid-template-columns: repeat(2, 1fr);        
+		}
+
+		@media (min-width: $bp-medium) {
+			display: flex;  
+			gap: 2rem;
+		}
+
+		.col {
+			flex: 1;
+		}
+	}
+
+	a {
+		color: $white;
+
+		&:hover {
+			text-decoration: none;
+		}
+	}
+
+	.social-links {
+		margin: 6px 0px 32px 0px;
+		display: flex;
+		gap: 1rem;
+
+		a {
+			text-decoration: none;
+		}
+
+		.social {
+			width: 2em;
+		}
+	}
+}
