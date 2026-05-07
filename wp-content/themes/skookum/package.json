@@ -1,0 +1,24 @@
+{
+  "name": "skookum",
+  "version": "1.0.0",
+  "description": "A starter theme based off of underscores.",
+  "author": "BBogard",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "WordPress",
+    "Theme"
+  ],
+  "engines": {
+    "node": "v20.9.0"
+  },
+  "repository": {
+    "type": "git"
+  },
+  "dependencies": {
+    "sass": "^1.70.0"
+  },
+  "scripts": {
+    "dev": "sass --watch sass/style.scss style.css --style compressed",
+    "build": "sass sass/style.scss style.css --style compressed"
+  }
+}
