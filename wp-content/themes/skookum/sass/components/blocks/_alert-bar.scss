@@ -1,0 +1,36 @@
+@use "../../utilities/variables" as *;
+
+.alert-bar {
+	background-color: $color-primary;
+	color: $color-white;
+	display: none;
+
+	> .container {
+		padding: 10px 20px;
+		width: 100%;
+		margin: 0 auto;
+		display: flex;
+		align-items: flex-start;
+		gap: 10px;
+	}
+
+	&__message {
+		width: 100%;
+	}
+
+	a {
+		color: $color-white;
+
+		&:hover {
+			color: $color-secondary;
+		}
+	}
+
+	p {
+		margin: 10px 0;
+	}
+
+	&.active {
+		display: block;
+	}
+}

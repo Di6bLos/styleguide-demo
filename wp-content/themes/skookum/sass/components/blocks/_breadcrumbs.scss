@@ -1,0 +1,8 @@
+@use "../../utilities/variables" as *;
+
+.breadcrumbs {
+
+    span:last-child {
+        display: none;
+    }
+}
