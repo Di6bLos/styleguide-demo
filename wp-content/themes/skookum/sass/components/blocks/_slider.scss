@@ -1,0 +1,8 @@
+@use './../../utilities/variables' as *;
+
+.slider {
+	img {
+		height: 100%;
+		object-fit: cover;	
+	}
+}
