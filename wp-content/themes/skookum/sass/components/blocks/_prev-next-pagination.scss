@@ -1,0 +1,50 @@
+@use './../../utilities' as *;
+
+.prev-next-pagination {
+	display: flex;
+	justify-content: space-between;
+	padding: 40px 0;
+
+	&__link {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		text-decoration: none;
+		color: $color-primary;
+		font-weight: 700;
+
+		&:hover {
+			text-decoration: underline;
+			color: $color-secondary;
+
+			svg {
+				fill: $color-secondary;
+			}
+		}
+
+		&.next:only-child {
+			margin-left: auto;
+		}
+	}	
+
+	svg {
+		// Adjust size based on font-size
+		width: 1.5em; 
+		height: 1.5em;
+		vertical-align: middle;
+		fill: $color-primary;
+		transition: $transition;
+	}
+	
+	.prev:hover {
+		svg {
+			transform: translateX(-5px);
+		}
+	}
+
+	.next:hover {
+		svg {
+			transform: translateX(5px);
+		}
+	}
+}
