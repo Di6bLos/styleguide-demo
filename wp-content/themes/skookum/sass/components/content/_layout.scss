@@ -1,0 +1,60 @@
+@use "../../utilities/variables" as *;
+
+.container {
+	width: 100%;
+	max-width: $bp-xlarge;
+	margin: 0 auto;
+	padding: 0 $spacing-small;
+	
+	@media (min-width: $bp-medium) {
+		padding: 0 $spacing-medium;
+	}
+}
+
+.row {
+	@media (min-width: $bp-medium) {
+		display: flex;
+	}
+}
+
+.alignleft {
+	
+	/*rtl:ignore*/
+	float: left;
+	
+	/*rtl:ignore*/
+	margin-right: 1.5em;
+	margin-bottom: 1.5em;
+}
+
+.alignright {
+	
+	/*rtl:ignore*/
+	float: right;
+	
+	/*rtl:ignore*/
+	margin-left: 1.5em;
+	margin-bottom: 1.5em;
+}
+
+.aligncenter {
+	clear: both;
+	margin-bottom: 1.5em;
+}
+
+.alignfull {
+	margin-left: -$spacing-medium;
+	margin-right: -$spacing-medium;
+}
+
+.site-main {
+	padding: $spacing-medium $spacing-small;
+
+	@media (min-width: $bp-medium) {
+		padding: $spacing-large $spacing-medium;
+	}
+}
+
+.hide {
+	display: none;
+}
