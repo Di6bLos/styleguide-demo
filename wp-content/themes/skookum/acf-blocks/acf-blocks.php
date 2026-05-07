@@ -1,0 +1,15 @@
+<?php
+/**
+ * Pulling in the ACF Blocks and functions here.
+ *
+ *
+ * @package skookum;
+ */
+
+if ( function_exists( 'acf_add_local_field_group' ) ) : 
+	require get_template_directory() . '/acf-blocks/demo-block/demo-block-reg.php';
+	require get_template_directory() . '/acf-blocks/accordion/accordion-reg.php';
+	require get_template_directory() . '/acf-blocks/callout-box/callout-box-reg.php';
+endif;
+
+?>
