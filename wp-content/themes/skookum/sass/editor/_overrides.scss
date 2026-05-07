@@ -1,0 +1,113 @@
+@use './../utilities/variables' as *;
+@use './../base/elements/buttons' as *;
+
+:root :where(.editor-styles-wrapper),
+.editor-styles-wrapper { // This is the container of the editor. Put all overrides within.
+    padding: 0px 30px;
+
+    .prev-next-pagination__link {
+        pointer-events: none;
+    }
+
+    button,
+    input,
+    select,
+    optgroup,
+    textarea {
+        font-size: $font-size-xsmall;
+
+        @media (min-width: $bp-small) {
+            font-size: $font-size-small;
+        }
+    }
+
+    iframe {
+        height: revert-layer;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="url"],
+    input[type="password"],
+    input[type="search"],
+    input[type="number"],
+    input[type="tel"],
+    input[type="range"],
+    input[type="date"],
+    input[type="month"],
+    input[type="week"],
+    input[type="time"],
+    input[type="datetime"],
+    input[type="datetime-local"],
+    input[type="color"],
+    textarea {
+        color: $color-black;
+        border: 1px solid $color-black;
+
+        &:focus {
+            color: $color-black;
+        }
+    }
+    
+    .wp-element-button, 
+    .wp-block-button__link {
+        width: fit-content;
+        padding: 10px 20px;
+        border: 2px solid transparent;
+        border-radius: 5px;
+        font-size: $font-size-small;
+        font-weight: 600;
+        cursor: pointer;
+        text-align: center;
+        text-decoration: none;
+
+        /* $text-color, $background-color, $border-color */
+        @include button-styles($color-white, $color-primary, $color-primary);
+
+        &:hover {
+            background-color: $color-secondary;
+            color: $color-white;
+        }
+    }
+
+    .is-style-outline .wp-block-button__link {
+        @include button-styles($color-primary, $color-white, $color-primary);
+    }
+
+    select {
+        border: 1px solid $color-black;
+    }
+
+   .image-zoom .zoom-btn { // Hide zoom icon - we don't want it to work in the editor.
+        display: none;
+    }
+
+    .image-comparison-slider { // Set min-height to force this to work in the example window.
+        min-height: 400px;
+    }
+
+    .swiper {
+        height: auto;
+        aspect-ratio: 16 / 9;
+
+        img {
+            width: 100%;
+        }
+    }
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    // This is the variable font weight range. When linking to individual files, specify the weight in separate @font-face rules.
+    font-weight: 100 200 300 400 500 600 700 800 900; 
+    src: url("/wp-content/themes/skookum/fonts/Roboto-VariableFont.ttf");
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: italic;
+    // This is the variable font weight range. When linking to individual files, specify the weight in separate @font-face rules.
+    font-weight: 100 200 300 400 500 600 700 800 900;
+    src: url("/wp-content/themes/skookum/fonts/Roboto-Italic-VariableFont.ttf");
+}
