@@ -1,0 +1,57 @@
+@use '../../utilities/variables' as *;
+
+.scroll-to-top {
+	width: 100%;
+	display: flex;
+	justify-content: flex-end;
+	padding: 40px 0;
+	
+	&__btn {
+		display: flex;
+		background: $transparent;
+		border: none;
+		flex-direction: column;
+		align-items: center;
+		gap: .5em;
+		text-decoration: none;
+
+		&:hover {
+			background: $transparent;
+		}
+	
+		img {
+			max-width: 25px;
+			transition: $transition;
+	
+			@media (min-width: $bp-small) {
+				max-width: 40px;
+			}
+		}
+
+		&:hover {
+			img {
+				transform: translateY(-5px);
+			}
+		}
+	
+		img {
+			max-width: 25px;
+			transition: transform .2s;
+	
+			@media (min-width: $bp-small) {
+				max-width: 40px;
+			}
+		}
+
+		&:hover {
+			img {
+				transform: translateY(-5px);
+			}
+		}
+	}
+	
+	&__label {
+		color: $black;
+		font-size: .9em;
+	}
+}
