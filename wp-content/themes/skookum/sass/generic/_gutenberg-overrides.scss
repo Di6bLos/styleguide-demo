@@ -1,0 +1,21 @@
+@use "./../utilities/variables" as *;
+
+:root {
+	:where(.wp-block-columns.has-background) {
+		padding-inline: 0px;
+		
+		.wp-block-column.is-layout-constrained {
+			padding: 0;
+			max-width: $bp-xlarge;
+			margin: 0 auto;
+		}
+
+		.wp-block-column {
+			padding-inline: 20px;
+		
+			@media (min-width: $bp-medium) {
+				padding-inline: 40px;
+			}
+		}
+	}
+}

@@ -1,0 +1,22 @@
+@use './../../utilities/variables' as *;
+
+.callout-box {
+	border: 2px solid $color-secondary;
+	padding: 0;
+	border-radius: 5px;
+
+	&__title {
+		color: $color-white;
+		background-color: $color-secondary;
+		margin: 0;
+		padding: 10px 20px;
+	}
+
+	&__content {
+		padding: 0 20px;
+	}
+
+	.btn {
+		margin: 0 0 20px;
+	}
+}
