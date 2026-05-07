@@ -1,0 +1,13 @@
+<?php
+/**
+ * Pulling in the ACF Blocks and functions here.
+ *
+ *
+ * @package freshy;
+ */
+
+if ( function_exists( 'acf_add_local_field_group' ) ) : 
+	require get_template_directory() . '/acf-blocks/demo-block/demo-block-reg.php';
+endif;
+
+?>

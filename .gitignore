@@ -1,0 +1,13 @@
+# ignore OS-generated hidden files
+.DS_Store
+.DS_Store?
+.vscode/
+
+# ignore local dev stuff
+/wp-content/themes/freshy/package-lock.json
+/wp-content/themes/freshy/node_modules/
+/wp-content/themes/freshy/style.css
+/wp-content/themes/freshy/style.css.map
+
+# ignore uploads
+/wp-content/uploads/
