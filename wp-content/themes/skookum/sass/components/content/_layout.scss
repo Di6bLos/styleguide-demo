@@ -1,0 +1,18 @@
+@use "../../utilities/variables" as *;
+
+.container {
+	width: 100%;
+	max-width: $bp-xlarge;
+	margin: 0 auto;
+	padding: 0 20px;
+	
+	@media (min-width: $bp-medium) {
+		padding: 0 40px;
+	}
+}
+
+.row {
+	@media (min-width: $bp-medium) {
+		display: flex;
+	}
+}
