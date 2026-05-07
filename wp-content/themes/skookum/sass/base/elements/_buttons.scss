@@ -1,0 +1,54 @@
+@use './../../utilities/variables' as *;
+
+// Button variables
+$button-padding: 10px 20px;
+$button-border-radius: 3px;
+
+@mixin button-styles($text-color, $background-color, $border-color ) {
+    color: $text-color;
+    background-color: $background-color;
+	border: 2px solid;
+    border-color: $border-color;
+	transition: $transition;
+    padding: $button-padding;
+    border-radius: $button-border-radius;
+    font-weight: 700;
+	cursor: pointer;
+
+    &:hover {
+        background-color: $text-color;
+        color: $background-color;
+		border-color: $border-color;
+    }
+
+    &:visited {
+        color: $text-color;
+    }
+
+    &:hover:visited {
+        color: $background-color;
+    }
+
+	&:active,
+	&:focus {
+		outline: dotted 1px $background-color;
+	}
+}
+
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+.wp-block-button__link {
+	@include button-styles($color-white, $color-primary, $color-primary);
+}
+
+.is-style-outline .wp-block-button__link {
+	@include button-styles($color-primary, $color-white, $color-primary);
+}
+
+.btn {
+	display: inline-block;
+	text-decoration: none;
+	@include button-styles($color-white, $color-primary, $color-primary);
+}
