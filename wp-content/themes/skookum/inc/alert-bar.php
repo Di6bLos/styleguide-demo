@@ -1,0 +1,40 @@
+<?php
+/**
+ * Alert Bar
+ * 
+ * This function displays an alert bar at the top of the page.
+ * 
+ * @package skookum
+ */
+
+function get_alert_bar() {
+	$alert_bar = get_field('alert_bar_toggle', 'option');
+	$alert_bar_message = get_field('alert_bar_message', 'option');
+	$alert_bar_background_color = get_field('alert_bar_background_color', 'option');
+	$alert_bar_text_color = get_field('alert_bar_text_color', 'option');
+
+	if ($alert_bar) : ?>
+
+		<div class="alert-bar closed">
+
+			<div
+			class="alert-bar-wrapper"
+			style="background-color: <?php echo esc_attr( $alert_bar_background_color ); ?>; color: <?php echo esc_attr( $alert_bar_text_color ); ?>;"
+			>
+			
+				<div class="container">
+					
+					<button class="close-btn" style="color: <?php echo esc_attr( $alert_bar_text_color ) ?>;" aria-label="Close alert message">
+						<span class="close-btn__icon"></span>
+					</button>
+
+					<span class="alert-bar__message"><?php echo wp_kses_post( $alert_bar_message );  ?></span>
+
+				</div> <!-- .container -->
+
+			</div> <!-- .alert-bar-wrapper -->
+
+		</div> <!-- .alert-bar -->
+		
+	<?php endif;
+}
