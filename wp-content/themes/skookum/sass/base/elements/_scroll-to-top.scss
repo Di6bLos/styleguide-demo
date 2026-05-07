@@ -1,0 +1,45 @@
+@use '../../utilities/variables' as *;
+
+.scroll-to-top {
+	width: 100%;
+	display: flex;
+	justify-content: flex-end;
+	padding: 40px 0;
+	overflow: visible;
+	
+	&__btn {
+		display: flex;
+		background: $color-transparent;
+		border: none;
+		flex-direction: column;
+		align-items: center;
+		gap: .5em;
+		text-decoration: none;
+
+		&:hover {
+			background: $color-transparent;
+
+			svg {
+				transform: translateY(-5px);
+			}
+		}
+	
+		svg {
+			max-width: 25px;
+			transition: $transition;
+	
+			@media (min-width: $bp-small) {
+				max-width: 40px;
+			}
+
+			use {
+				fill: $color-primary;
+			}
+		}
+	}
+	
+	&__label {
+		color: $color-black;
+		font-size: .9em;
+	}
+}
