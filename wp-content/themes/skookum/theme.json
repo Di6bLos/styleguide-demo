@@ -1,0 +1,121 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"layout":{
+            "contentSize": "1440px",
+			"wideSize": "100%"
+        },
+		"appearanceTools": true,
+		"color": {
+			"defaultPalette": false,
+			"palette": [
+				{
+					"color": "#2B376E",
+					"name": "Wave Blue",
+					"slug": "wave-blue"
+				},
+				{
+					"color": "#007CAD",
+					"name": "Line Blue",
+					"slug": "line-blue"
+				},
+				{
+					"color": "#156E8A",
+					"name": "Wave Teal",
+					"slug": "wave-teal"
+				},
+				{
+					"color": "#007775",
+					"name": "Wave Green",
+					"slug": "wave-green"
+				},
+				{
+					"color": "#00763C",
+					"name": "Line Green",
+					"slug": "line-green"
+				},
+				{
+					"color": "#34A853",
+					"name": "Alert Green",
+					"slug": "alert-green"
+				},
+				{
+					"color": "#D84E34",
+					"name": "Alert Red",
+					"slug": "alert-red"
+				},
+				{
+					"color": "#F5A623",
+					"name": "Hi-lite Yellow",
+					"slug": "hi-lite-yellow"
+				},
+				{
+					"color": "#F38B00",
+					"name": "Line Orange",
+					"slug": "line-orange"
+				},
+				{
+					"color": "#9AB6D3",
+					"name": "Line Light Blue",
+					"slug": "line-light-blue"
+				},
+				{
+					"color": "#D6078E",
+					"name": "Action Pink",
+					"slug": "action-pink"
+				},
+				{
+					"color": "#A74FC4",
+					"name": "Line Purple",
+					"slug": "line-purple"
+				},
+				{
+					"color": "#F5F5F5",
+					"name": "Beige",
+					"slug": "beige"
+				},
+				{
+					"color": "#677483",
+					"name": "Mode Gray",
+					"slug": "mode-gray"
+				},
+				{
+					"color": "#4C4C4C",
+					"name": "Charcoal",
+					"slug": "charcoal"
+				},
+				{
+					"color": "#333333",
+					"name": "Dark Charcoal",
+					"slug": "dark-charcoal"
+				},
+				{
+					"color": "#FFF",
+					"name": "White",
+					"slug": "white"
+				},
+				{
+					"color": "#F0F0F0",
+					"name": "Light Gray",
+					"slug": "gray-light"
+				},
+				{
+					"color": "#AAAAAA",
+					"name": "Gray",
+					"slug": "gray"
+				},
+				{
+					"color": "#5A5A5A",
+					"name": "Dark Gray",
+					"slug": "gray-dark"
+				},
+				{
+					"color": "#000",
+					"name": "Black",
+					"slug": "black"
+				}
+			]
+		}
+	}
+}

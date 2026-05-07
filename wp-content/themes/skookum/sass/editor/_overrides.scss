@@ -1,0 +1,57 @@
+@use './../utilities/variables' as *;
+
+.editor-styles-wrapper { // This is the container of the editor. Put all overrides within.
+    padding: 0px 30px;
+
+    button,
+    input,
+    select,
+    optgroup,
+    textarea {
+        font-size: 0.8rem;
+
+        @media (min-width: $bp-small) {
+            font-size: 1rem;
+        }
+    }
+
+    iframe {
+        height: revert-layer;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="url"],
+    input[type="password"],
+    input[type="search"],
+    input[type="number"],
+    input[type="tel"],
+    input[type="range"],
+    input[type="date"],
+    input[type="month"],
+    input[type="week"],
+    input[type="time"],
+    input[type="datetime"],
+    input[type="datetime-local"],
+    input[type="color"],
+    textarea {
+        color: $color-black;
+        border: 1px solid $color-black;
+
+        &:focus {
+            color: $color-black;
+        }
+    }
+
+    select {
+        border: 1px solid $color-black;
+    }
+
+   .image-zoom .zoom-btn { // Hide zoom icon - we don't want it to work in the editor.
+        display: none;
+    }
+
+    .image-comparison-slider { // Set min-height to force this to work in the example window.
+        min-height: 400px;
+    }
+}
