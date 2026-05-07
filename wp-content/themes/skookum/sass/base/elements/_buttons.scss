@@ -1,0 +1,21 @@
+@use './../../utilities/variables' as *;
+
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+.wp-block-button__link {
+	border: 2px solid;
+	border-radius: $button-border-radius;
+
+	@include button-styles($color-white, $color-primary, $color-primary);
+}
+
+.is-style-outline .wp-block-button__link {
+	@include button-styles($color-primary, $color-white, $color-primary);
+}
+
+.btn {
+	padding: $button-padding;
+	@include button-styles($color-white, $color-primary, $color-primary);
+}
