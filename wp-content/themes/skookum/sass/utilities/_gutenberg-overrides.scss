@@ -1,0 +1,9 @@
+@use './../utilities/variables' as *;
+
+.wp-block-columns.has-background:not( .alignfull ) {
+	padding-inline: $spacing-small;
+
+	@media (min-width: $bp-medium) {
+		padding-inline: $spacing-medium;
+	}
+}
