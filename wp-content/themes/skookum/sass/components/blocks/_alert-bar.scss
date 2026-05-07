@@ -1,0 +1,50 @@
+@use "../../utilities/variables" as *;
+
+.alert-bar {
+	background-color: $color-primary;
+	color: $color-white;
+	display: none;
+    padding: 10px 0px;
+
+	&__message {
+		width: 100%;
+	}
+
+	a {
+		color: $color-white;
+
+		&:hover {
+			color: $color-secondary;
+		}
+	}
+
+	p {
+		margin: 10px 0;
+	}
+
+	&.active {
+		display: block;
+	}
+
+	.close-btn {
+		background-color: $color-transparent;
+        margin: -5px -15px 0px 0px; // Negative margins to account for padding.
+        float: right;
+	}
+
+	.close-btn {
+		color: $color-white;
+		// currentcolor is used to inherit color from inline styles added in block editor.
+		&:hover {
+			border-color: currentcolor;
+		}
+
+		&__icon {
+			background-color: currentcolor;
+
+			&::after {
+				background-color: currentcolor;
+			}
+		}
+	}
+}
