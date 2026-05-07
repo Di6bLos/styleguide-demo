@@ -1,0 +1,15 @@
+{
+    "name": "acf/callout-box",
+	"title": "Callout Box",
+    "description": "A callout box is a container styled to highlight important information.",
+    "category": "text",
+    "icon": "format-aside",
+    "keywords": ["callout box", "cta"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "callout-box.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}
