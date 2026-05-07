@@ -1,0 +1,59 @@
+@use './../../utilities/variables' as *;
+
+.posts {
+	padding-block: 40px;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	grid-gap: 40px 20px;
+
+	@media (min-width: $bp-medium) {
+		grid-gap: 40px;
+	}
+	
+	&__card {
+		width: 100%;
+		margin: 0 auto;
+		max-width: 600px;
+	}
+
+	&__image {
+		margin-bottom: 10px;
+
+		img {
+			width: 100%;
+			height: auto;
+			object-fit: cover;
+			aspect-ratio: 4/3;
+		}
+	}
+
+	&__content {
+		a,
+		h3 {
+			margin: 0;
+		}
+
+		a {
+			color: $color-tertiary;
+			text-decoration: none;
+
+			&:hover {
+				text-decoration: underline;
+			}
+		}
+
+		h3 {
+			font-size: $font-size-xlarge;
+			font-weight: 700;
+			margin-block: 10px 5px;
+
+			@media (min-width: $bp-large) {
+				font-size: $font-size-xxlarge;
+			}
+		}
+	}
+
+	&__categories {
+		text-transform: uppercase;
+	}
+}
