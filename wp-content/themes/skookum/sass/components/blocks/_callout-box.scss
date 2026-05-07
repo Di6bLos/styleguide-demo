@@ -1,0 +1,19 @@
+@use './../../utilities/variables' as *;
+
+.callout-box {
+	border: 2px solid $color-primary;
+	padding: 0;
+
+	&__title {
+		color: $color-white;
+		background-color: $color-primary;
+		margin: 0;
+		padding: .5rem;
+	}
+
+	&__content {
+		padding: 1rem .5rem;
+	}
+
+
+}
