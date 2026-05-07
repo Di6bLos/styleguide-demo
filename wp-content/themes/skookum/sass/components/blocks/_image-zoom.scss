@@ -1,0 +1,98 @@
+@use"../../utilities/variables" as *;
+
+/* Style the Image Used to Trigger the Modal */
+.zoom-trigger {
+	cursor: pointer;
+		transition: $transition;
+
+	&:hover {
+		opacity: 0.7;
+	}
+}
+
+/* (background) */
+.zoom-overlay {
+	display: none; /* Hidden by default */
+	position: fixed;
+	padding: 6rem 1rem 2rem; /* Location of the box */
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	overflow: auto; /* Enable scroll if needed */
+	background-color: $black; /* Fallback color */
+	background-color: $overlay-dark; /* Black w/ opacity */
+	/* Center the image */
+	flex-direction: column; 
+	align-items: center;
+	justify-content: center;
+	z-index: 10; /* Sit on top */
+
+	&.open {
+		display: flex;
+	}
+
+	.zoom-content {
+		display: flex;
+		height: 100%; // Works with aspect-ratio
+		aspect-ratio: 16/10;
+		overflow: scroll;
+		background-color: $black;
+		text-align: center;
+		border-radius: 0;
+		padding: 1rem;
+		
+		img {
+			margin: 0 auto;
+		}
+		
+		@media (min-width: $bp-medium) {
+			padding: 2rem;
+		}
+	}
+
+	/* Caption (Pulled from alt text) */
+	.caption {
+		display: block;
+		max-width: 700px;
+		text-align: center;
+		color: $white;
+		padding: .5rem;
+		height: fit-content;
+	}
+
+	.button-container {
+		position: absolute;
+		top: 15px;
+		right: 35px;
+		font-size: 40px;
+		font-weight: bold;
+		transition: 0.3s;
+		z-index: 12;
+
+        button {
+            cursor: pointer;
+        }
+	}
+}
+
+/* Add Animation - Zoom in the Image */
+.zoom-content, .caption {
+	animation-name: zoom;
+	animation-duration: 0.6s;
+}
+
+@keyframes zoom {
+	from {transform:scale(0)}
+	to {transform:scale(1)}
+}
+
+.zoom-image {
+	transform-origin: center;
+	cursor: grab; /* Add this line to indicate draggable */
+	user-select: none; /* Prevent text selection during dragging */
+}
+
+body.no-scroll {
+	overflow: hidden;
+}

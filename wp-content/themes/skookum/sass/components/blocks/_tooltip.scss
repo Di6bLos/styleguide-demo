@@ -1,0 +1,67 @@
+@use './../../utilities/variables' as *;
+
+.custom-tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+
+  span {
+    font-style: italic;
+    padding: 0 20px 0 0; 
+    position: relative;
+
+    &::after {
+      content: 'i';
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      right: -2px;
+      bottom: 0;
+      border-radius: 50%;
+      border: 2px solid black;
+      font-size: 13px;
+      background-color: $primary;
+      color: $white;
+    }
+  }
+
+  &:hover dialog,
+  &:focus-within dialog {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  dialog {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    background-color: $primary;
+    color: $white;
+    text-align: center;
+    border-radius: 5px;
+    width: 10rem;
+    padding: 10px 5px;
+    z-index: 1;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%) translateY(-10px);
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+
+    &::before {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 10px 8px 0 8px;
+      border-style: solid;
+      border-color: $primary transparent transparent transparent;
+    }
+  }
+}
