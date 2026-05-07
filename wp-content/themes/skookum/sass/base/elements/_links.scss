@@ -1,0 +1,25 @@
+@use './../../utilities/variables' as *;
+
+a {
+	color: $primary;
+    transition: $transition;
+
+	&:visited {
+		color: $primary;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+		color: $secondary;
+	}
+
+	&:focus {
+		outline: thin dotted;
+	}
+
+	&:hover,
+	&:active {
+		outline: 0;
+	}
+}
