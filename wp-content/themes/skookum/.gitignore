@@ -1,0 +1,8 @@
+# ignore local dev stuff
+package-lock.json
+node_modules/
+linters/
+css/style.css
+css/style.css.map
+css/editor.css
+css/editor.css.map

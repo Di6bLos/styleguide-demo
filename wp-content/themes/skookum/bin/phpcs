@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+THEME_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$THEME_DIR"
+exec php phpcs.phar "$@"

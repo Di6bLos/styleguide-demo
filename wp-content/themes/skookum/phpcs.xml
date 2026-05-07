@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<ruleset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="Skookum" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/squizlabs/PHP_CodeSniffer/master/phpcs.xsd">
+
+	<description>Skookum theme coding standards.</description>
+
+	<!-- Path to WordPress Coding Standards. -->
+	<config name="installed_paths" value="linters/wpcs"/>
+
+	<!-- Use the WordPress-Extra ruleset (includes WordPress and WordPress-Core). -->
+	<rule ref="WordPress-Extra"/>
+
+	<!-- Check docblock comments. -->
+	<rule ref="WordPress-Docs"/>
+
+	<config name="minimum_supported_wp_version" value="6.0"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="skookum"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="skookum"/>
+			</property>
+		</properties>
+		
+		<!-- Variables don't need a prefix — only functions, constants, and hooks do. -->
+		<exclude name="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound"/>
+	</rule>
+
+</ruleset>
