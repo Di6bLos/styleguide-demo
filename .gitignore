@@ -1,0 +1,13 @@
+# ignore OS-generated hidden files
+.DS_Store
+.DS_Store?
+.vscode/
+
+# ignore local dev stuff
+/wp-content/themes/skookum/package-lock.json
+/wp-content/themes/skookum/node_modules/
+/wp-content/themes/skookum/style.css
+/wp-content/themes/skookum/style.css.map
+
+# ignore uploads
+/wp-content/uploads/
