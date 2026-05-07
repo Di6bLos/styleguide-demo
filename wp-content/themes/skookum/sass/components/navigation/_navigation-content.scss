@@ -1,0 +1,27 @@
+@use './../../utilities/variables' as *;
+
+// Content navigation styles (comments, posts, pagination)
+.comment-navigation,
+.posts-navigation,
+.post-navigation {
+    .site-main {
+        margin: 0 0 1.5em;
+    }
+
+    .nav-links {
+        display: flex;
+
+        a {
+            @include underline-effect(2px);
+        }
+    }
+
+    .nav-previous {
+        flex: 1 0 50%;
+    }
+
+    .nav-next {
+        text-align: end;
+        flex: 1 0 50%;
+    }
+}
