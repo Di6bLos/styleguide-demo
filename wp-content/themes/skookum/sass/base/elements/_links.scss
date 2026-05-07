@@ -1,0 +1,39 @@
+@use './../../utilities/variables' as *;
+
+a {
+	color: $color-primary;
+    transition: $transition;
+
+	&:visited {
+		color: $color-primary;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+		color: $color-secondary;
+	}
+
+	&:focus {
+		outline: thin dotted;
+	}
+
+	&:hover,
+	&:active {
+		outline: 0;
+	}
+
+	&[target="_blank"] {
+		&::after {
+			content: url('./icons/external-link-icon.svg');
+			display: inline-block;
+			width: 12px;
+			margin-left: 3px;
+
+			@media (min-width: $bp-small) {
+				width: 16px;
+				margin-left: 6px;
+			}
+		}
+	}
+}
