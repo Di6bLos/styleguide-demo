@@ -1,0 +1,36 @@
+@use './../../utilities/variables' as *;
+
+ul,
+ol {
+	margin: 0;
+	padding: .5em 0 0 1.5em;
+	font-size: $font-size-medium;
+
+	@media (min-width: $bp-small) {
+		font-size: $font-size-large;
+	}
+}
+
+ul {
+	list-style: disc;
+}
+
+ol {
+	list-style: decimal;
+}
+
+dt {
+	font-weight: 700;
+}
+
+dd {
+	margin: 0 1.5em 1.5em;
+}
+
+li {
+	margin-bottom: .5em;
+}
+
+ul ul {
+	list-style: circle;
+}
