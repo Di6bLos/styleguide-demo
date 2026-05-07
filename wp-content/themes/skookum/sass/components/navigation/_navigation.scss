@@ -1,0 +1,244 @@
+@use './../../utilities/variables' as *;
+
+.main-navigation {
+    width: 100%;
+    padding: 10px 0;
+    background-color: $color-white;
+    border-bottom: 1px solid $color-primary;
+    position: sticky;
+    z-index: 4;
+    top: 0;
+
+    @media (min-width: $bp-medium) {
+        padding: 0;
+    }
+
+    &.stuck {
+        box-shadow: $box-shadow;
+        border: none;
+    }   
+
+    .menu-item-has-children {
+        .sub-menu-icon {
+            color: $color-primary;
+            background-color: $color-transparent;
+            border: none;
+            border-bottom: 2px solid $color-transparent;
+            padding: 0;
+            margin: 0 0 0 5px;
+            background: url('./../icons/down-menu-arrow.svg') no-repeat center;
+            width: 15px;
+            height: 10px;
+            transition: $transition;
+            display: inline-block;
+        }
+
+        &.toggled {
+            .sub-menu-icon {
+                transform: rotate(180deg) translateY(2px);
+            }
+        }
+
+        > a {
+            pointer-events: none;
+        }
+    }
+     
+    ul {
+        display: none;
+        list-style: none;
+        margin: 0;
+        padding-left: 0;
+
+        @media (min-width: $bp-medium) {
+            padding-block: 25px;
+        }
+
+        li {
+            position: relative;
+            margin: 0px 15px;
+            padding: 20px 0px;
+            cursor: pointer;
+            transition: $transition;
+            text-align: center;
+
+            @media (min-width: $bp-medium) {
+                width: max-content;
+                display: block;
+                padding: 0;
+                border-bottom: 2px solid $color-transparent;
+
+                &:hover,
+                &.focus {
+                    border-bottom: 2px solid $color-primary;
+                }
+
+                &.current-menu-item {
+                    border-bottom: 2px solid $color-primary;
+                }
+            }
+        }
+
+        a {
+            font-size: $font-size-small;
+            display: inline-block;
+            text-decoration: none;
+            padding: 0;
+            border-bottom: 2px solid $color-transparent;
+            transition: $transition;
+
+
+            &[aria-current="page"] {
+                border-bottom: 2px solid $color-gray-dark;
+            }
+
+            @media (min-width: $bp-medium) {
+                &[aria-current="page"] {
+                    border-bottom: 2px solid $color-transparent;
+                }
+            }
+        }
+
+        // Dropdown
+        .sub-menu {
+            background-color: $color-white;
+            border-top: 0px solid $color-primary; 
+            position: relative;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            z-index: 4;
+            margin: 20px 0px 0px 0px;
+            width: 80vw;
+
+            @media (min-width: $bp-medium) {
+                position: absolute;
+                border-top: 1px solid $color-primary; 
+                top: 51px;
+                left: -40px;
+                z-index: 2;
+                padding: 0px 20px 20px 20px;
+                margin: 0px 0px 0px -20px;
+                min-width: 200px;
+                border: 1px solid $color-primary;
+                border-top: none;
+                width: auto;
+            }
+
+            &.toggled {
+                display: flex;
+            }
+
+            li {
+                margin: 0px 0px 20px 0px;
+                padding: 0px 0px 20px 0px;
+
+                @media (min-width: $bp-medium) {
+                    padding: 0px;
+                }
+
+                &:last-child {
+                    margin-bottom: 0px;
+                    padding-bottom: 0px;
+                }
+            }
+        }
+    }
+}
+
+/* Small menu. */
+.menu-toggle {
+    border: 1px solid $color-primary;
+    background-color: $color-transparent;
+    padding: .25rem;
+    cursor: pointer;
+    border-radius: .250em;
+
+    &:hover {
+        background-color: $color-transparent;
+        border-color: $color-primary;
+    }
+
+    &__icon {
+        display: block;
+        background-color: $color-primary;
+        height: 3px;
+        width: 25px;
+        margin: 10px 0;
+        position: relative;
+        transition: all 0.35s ease-out;
+        transform-origin: center;
+
+        &::before,
+        &::after {
+            content: " ";
+            display: block;
+            background-color: $color-primary;
+            height: 3px;
+            position: relative;
+            top: -7px;
+            transition: all 0.15s ease-out; /*taken down to hide quicker*/
+            transform-origin: center;
+        }
+
+        &::after {
+            top: 4px;
+            transition: all 0.35s ease-out;
+        }
+    }
+
+    &[aria-expanded="true"] .menu-toggle__icon {
+        transform: rotate(45deg);
+
+        &::before {
+            opacity: 0;
+        }
+
+        &::after {
+            transform: rotate(-90deg) translateX(7px);
+        }
+    }
+}
+
+.menu-toggle,
+.main-navigation.toggled .primary-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+@media (min-width: $bp-medium) {
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-navigation ul {
+        display: flex;
+        justify-content: end;
+        align-items: center;
+    }
+}
+
+.comment-navigation,
+.posts-navigation,
+.post-navigation {
+
+    .site-main {
+        margin: 0 0 1.5em;
+    }
+
+    .nav-links {
+        display: flex;
+    }
+
+    .nav-previous {
+        flex: 1 0 50%;
+    }
+
+    .nav-next {
+        text-align: end;
+        flex: 1 0 50%;
+    }
+}
