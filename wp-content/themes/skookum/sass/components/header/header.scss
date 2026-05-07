@@ -1,0 +1,50 @@
+@use './../../utilities/variables' as *;
+
+
+.entry-header {	
+	color: $primary;
+	margin-bottom: 2rem;
+
+	.entry-meta {
+		position: relative;
+		z-index: 2;
+		font-weight: 700;
+	}
+	
+	h1 {
+		font-size: clamp(2.5rem, 7vw, 3.5rem);
+		position: relative;
+		z-index: 2;
+		margin: 2rem 0 1rem;
+	}
+
+	&.featured-image {
+		position: relative;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		color: $white;
+		height: 40vh;
+		background-color: $primary; // fallback color if image doesn't load
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+		overflow: hidden;
+
+		&::after { // overlay for background image to darken it so text is more readable
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: $overlay;
+			z-index: 1;
+		}
+
+		a {
+			color: $white;
+		}
+	}
+}
+
