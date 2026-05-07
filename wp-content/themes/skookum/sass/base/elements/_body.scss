@@ -1,0 +1,5 @@
+@use './../../utilities/variables' as *;
+
+body {
+	background: $white; // Fallback for when there is no custom background color defined.
+}
