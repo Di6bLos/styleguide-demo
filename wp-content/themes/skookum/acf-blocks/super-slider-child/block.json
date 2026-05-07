@@ -1,0 +1,12 @@
+{
+    "name": "acf/super-slider-child",
+    "title": "Slide",
+    "description": "A single slide inside the Super Slider.",
+    "category": "media",
+    "parent": [ "acf/super-slider" ],
+    "icon": "slides",
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "super-slider-child.php"
+    }
+}

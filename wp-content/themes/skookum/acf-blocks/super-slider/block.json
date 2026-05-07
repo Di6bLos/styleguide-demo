@@ -1,0 +1,26 @@
+{
+    "name": "acf/super-slider",
+	"title": "Super Slider",
+    "description": "A slider block for displaying images or content in a sliding format.",
+    "category": "media",
+    "icon": "images-alt2",
+    "keywords": ["carousel", "image"],
+    "viewScript": ["file:./super-slider.js"],
+    "script": "swiper-js",
+    "style": "swiper-css",
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "super-slider.php"
+    },
+    "supports": {
+        "anchor": true,
+        "innerBlocks": true,
+        "align": ["wide", "full"]
+    },
+    "attributes": {
+        "align": {
+            "type": "string",
+            "default": "wide"
+        }
+    }
+}
