@@ -1,0 +1,16 @@
+{
+    "name": "acf/google-map",
+	"title": "Google Map",
+    "description": "Embed a Google Map with customizable markers and styles.",
+    "category": "media",
+    "icon": "location-alt",
+    "keywords": ["map", "location", "geolocation"],
+    "viewScript": "file:./google-map.js",
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "google-map.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}
